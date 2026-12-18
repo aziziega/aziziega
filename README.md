@@ -1,4 +1,4 @@
-<h2 align="left">Hey 👋 I’m Azizi, Fullstack Vibe Enggineer based in Indonesia 🇮🇩<br></h2>
+<h2 align="left">Hey 👋 I’m Azizi, Fullstack Vibe Engineer based in Indonesia 🇮🇩<br></h2>
 
 ###
 
